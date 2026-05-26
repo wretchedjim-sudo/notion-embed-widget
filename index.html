@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notion Embed Widget</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .widget {
+      width: 100%;
+      max-width: 600px;
+      padding: 24px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    button {
+      padding: 12px 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="widget">
+    <h1>My Notion Widget</h1>
+    <p>This is hosted on GitHub Pages and can be embedded in Notion.</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function changeText() {
+      document.getElementById("message").textContent =
+        "The button works. Notion did not kill it. Miracles do happen.";
+    }
+  </script>
+</body>
+</html>
